@@ -23,6 +23,7 @@ class UserResource extends JsonResource
             'name' => $this->name,
             'role' => $this->role,
             'face_picture_path' => $this->face_picture_path,
+            'face_embedding' => $this->face_embedding,
             'created_at' => $this->created_at?->toISOString(),
             'updated_at' => $this->updated_at?->toISOString(),
         ];

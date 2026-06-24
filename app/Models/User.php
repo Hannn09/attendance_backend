@@ -12,7 +12,7 @@ use Illuminate\Notifications\Notifiable;
 use Laravel\Sanctum\HasApiTokens;
 
 #[Fillable(['username', 'name', 'password', 'role', 'face_embedding', 'face_picture_path'])]
-#[Hidden(['password', 'remember_token', 'face_embedding'])]
+#[Hidden(['password', 'remember_token'])]
 class User extends Authenticatable
 {
     /** @use HasFactory<UserFactory> */
@@ -29,5 +29,15 @@ class User extends Authenticatable
             'password' => 'hashed',
             'face_embedding' => 'array',
         ];
+    }
+
+    public function schedules()
+    {
+        return $this->hasMany(Schedule::class);
+    }
+
+    public function attendances()
+    {
+        return $this->hasMany(Attendance::class);
     }
 }
