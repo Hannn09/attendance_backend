@@ -21,8 +21,10 @@ return new class extends Migration
             $table->text('check_out_photo')->nullable();
             $table->enum('status', ['Tepat Waktu', 'Terlambat', 'Izin', 'Alpha'])->default('Tepat Waktu');
             $table->boolean('is_overtime')->default(false);
-            $table->double('latitude')->nullable();
-            $table->double('longitude')->nullable();
+            $table->double('check_in_latitude')->nullable();
+            $table->double('check_in_longitude')->nullable();
+            $table->double('check_out_latitude')->nullable();
+            $table->double('check_out_longitude')->nullable();
             $table->timestamps();
 
             $table->index('user_id');

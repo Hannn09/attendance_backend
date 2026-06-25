@@ -31,10 +31,10 @@ class AttendanceReportController extends Controller
                     'name' => $attendance->user?->name,
                     'checkin_time' => $attendance->check_in_time,
                     'checkout_time' => $attendance->check_out_time,
-                    'checkin_latitude' => $attendance->latitude,
-                    'checkin_longitude' => $attendance->longitude,
-                    'checkout_latitude' => $attendance->latitude,
-                    'checkout_longitude' => $attendance->longitude,
+                    'checkin_latitude' => $attendance->check_in_latitude,
+                    'checkin_longitude' => $attendance->check_in_longitude,
+                    'checkout_latitude' => $attendance->check_out_latitude,
+                    'checkout_longitude' => $attendance->check_out_longitude,
                     'status' => $this->mapStatus($attendance->status),
                 ];
             });
@@ -130,6 +130,10 @@ class AttendanceReportController extends Controller
                             'is_overtime' => $attendance->is_overtime,
                             'check_in_photo' => $attendance->check_in_photo,
                             'check_out_photo' => $attendance->check_out_photo,
+                            'check_in_latitude' => $attendance->check_in_latitude,
+                            'check_in_longitude' => $attendance->check_in_longitude,
+                            'check_out_latitude' => $attendance->check_out_latitude,
+                            'check_out_longitude' => $attendance->check_out_longitude,
                         ] : null
                     ];
 

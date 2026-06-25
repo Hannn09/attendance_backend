@@ -18,8 +18,10 @@ class Attendance extends Model
         'check_out_photo',
         'status',
         'is_overtime',
-        'latitude',
-        'longitude'
+        'check_in_latitude',
+        'check_in_longitude',
+        'check_out_latitude',
+        'check_out_longitude'
     ])]
     protected $fillable = [
         'user_id',
@@ -30,8 +32,10 @@ class Attendance extends Model
         'check_out_photo',
         'status',
         'is_overtime',
-        'latitude',
-        'longitude'
+        'check_in_latitude',
+        'check_in_longitude',
+        'check_out_latitude',
+        'check_out_longitude'
     ];
 
     protected $casts = [

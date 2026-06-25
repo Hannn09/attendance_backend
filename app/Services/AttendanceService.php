@@ -43,8 +43,8 @@ class AttendanceService
                 'check_in_time' => $currentTime,
                 'check_in_photo' => $photo,
                 'status' => $status,
-                'latitude' => $latitude,
-                'longitude' => $longitude,
+                'check_in_latitude' => $latitude,
+                'check_in_longitude' => $longitude,
             ]);
 
             return $attendance;
@@ -89,6 +89,8 @@ class AttendanceService
                 'check_out_time' => $currentTime,
                 'check_out_photo' => $photo,
                 'is_overtime' => $isOvertime,
+                'check_out_latitude' => $latitude,
+                'check_out_longitude' => $longitude,
             ]);
 
             return $attendance->fresh();
